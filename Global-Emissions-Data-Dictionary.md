@@ -1,0 +1,21 @@
+### Data Dictionary:
+- `Year` - The year of the emission report
+- `Country.Name` - The name of a country
+- `Country.Code` - Abbreviation of country
+- `Country.GDP` - A country's gross domestic product for a given year
+- `Country.Population` - A country's population for a given year
+- `Emissions.Production.CH4` - The total amount of CH4 produced (kilotons)
+- `Emissions.Production.N2O` - The total amount of N2O produced (kilotons)
+- `Emissions.Production.CO2.Cement` - The total amount of CO2 produced (kilotons) related to the cement production
+- `Emissions.Production.CO2.Coal` - The total amount of CO2 produced (kilotons) related to the coal industry
+- `Emissions.Production.CO2.Gas` - The total amount of CO2 produced (kilotons) related to gas consumption
+- `Emissions.Production.CO2.Oil` - The total amount of CO2 produced (kilotons) related to oil consumption
+- `Emissions.Production.CO2.Flaring` - The total amount of CO2 produced (kilotons) related to flaring
+- `Emissions.Production.CO2.Other` - The total amount of CO2 produced (kilotons) related to flaring other areas (such that CO2 total is sum of components)
+- `Emissions.Production.CO2.Total` - The total amount of CO2 produced (kilotons)
+- `Emissions.Global Share.CO2.Cement` - The share of global CO2 produced (kilotons) related to the cement production
+- `Emissions.Global Share.CO2.Coal` - The share of global CO2 produced (kilotons) related to the coal industry
+- `Emissions.Global Share.CO2.Gas` - The share of global CO2 produced (kilotons) related to gas consumption
+- `Emissions.Global Share.CO2.Oil` - The share of global CO2 produced (kilotons) related to oil consumption
+- `Emissions.Global Share.CO2.Flaring` - The share of global CO2 produced (kilotons) related to flaring
+- `Emissions.Global Share.CO2.Total` - The share of global CO2 produced (kilotons)
