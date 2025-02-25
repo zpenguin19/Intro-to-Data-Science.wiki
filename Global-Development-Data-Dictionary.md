@@ -1,6 +1,4 @@
-## 1.1 Get to know data
-
-> #### Data description:
+### Data Dictionary:
 - `Country` - the name of the country that the data is taken from
 - `Year` - the year the data of a country is taken from
 - `Data.Health.Birth Rate` - the birth rate for the particular country and year
