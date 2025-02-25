@@ -1,0 +1,18 @@
+## Meeting 2/16
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Find two datasets 
+
+#### Key Discussion Points
+* Found animal shelter datasets, these were rejected due to lack of numerical columns and difficulty with date time conversions to create “age of animal” column. 
+* Found global electricity datasets, these were rejected due to too much whitespace in the datasets which makes merging too difficult.
+* Found datasets regarding sleep and lifestyle data, these were rejected since these datasets talk about different people and different variables. 
+* Found global emissions and global development datasets, these were approved. However, we need to make sure to add missing values in these datasets (as they are currently too clean) and filter out a portion of the dataset (as they are currently too large.)
+
+## Meeting 3/25
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Cleaning, wrangling, and merging the datasets
+
+#### Key Discussion Points
+* Used a command provided by Dr. AM to 'dirty' (add null values to several numeric columns) each dataset.
+* Cleaned the dataset by removing any rows with null values.
+* Combined 'Country' or 'Country.Name' column with 'Year' column to create one column 'Country_Year'. This is in place of an ID.
