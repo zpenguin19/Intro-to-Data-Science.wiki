@@ -18,7 +18,7 @@
 * Combined 'Country' or 'Country.Name' column with 'Year' column to create one column 'Country_Year'. This is in place of an ID.
 * Removed extra 'Year' and 'Country' columns after merging.
 * Removed extra 'Data.Health.Total Population' column, as there was already a 'Country.Population' column.
-* After 'dirty'ing, cleaning, and merging, we are left with 770 total rows. We had discussed choosing either certain countries or certain years to study, but since our dataset is significantly smaller than it was originally, we no longer need to do that.
+* After 'dirty'ing, cleaning, and merging, we are left with 786 total rows. We had discussed choosing either certain countries or certain years to study, but since our dataset is significantly smaller than it was originally, we no longer need to do that.
 
 ## Meeting 03/02
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
