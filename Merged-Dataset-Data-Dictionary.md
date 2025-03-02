@@ -1,0 +1,42 @@
+### Data Dictionary:
+- `Country_Year` - The name of the country and the year the data was collected
+- `Country.Code` - Abbreviation of country
+- `Country.GDP` - A country's gross domestic product for a given year
+- `Country.Population` - A country's population for a given year
+- `Emissions.Production.CH4` - The total amount of CH4 produced (kilotons)
+- `Emissions.Production.N2O` - The total amount of N2O produced (kilotons)
+- `Emissions.Production.CO2.Cement` - The total amount of CO2 produced (kilotons) related to the cement production
+- `Emissions.Production.CO2.Coal` - The total amount of CO2 produced (kilotons) related to the coal industry
+- `Emissions.Production.CO2.Gas` - The total amount of CO2 produced (kilotons) related to gas consumption
+- `Emissions.Production.CO2.Oil` - The total amount of CO2 produced (kilotons) related to oil consumption
+- `Emissions.Production.CO2.Flaring` - The total amount of CO2 produced (kilotons) related to flaring
+- `Emissions.Production.CO2.Other` - The total amount of CO2 produced (kilotons) related to flaring other areas (such that CO2 total is sum of components)
+- `Emissions.Production.CO2.Total` - The total amount of CO2 produced (kilotons)
+- `Emissions.Global Share.CO2.Cement` - The share of global CO2 produced (kilotons) related to the cement production
+- `Emissions.Global Share.CO2.Coal` - The share of global CO2 produced (kilotons) related to the coal industry
+- `Emissions.Global Share.CO2.Gas` - The share of global CO2 produced (kilotons) related to gas consumption
+- `Emissions.Global Share.CO2.Oil` - The share of global CO2 produced (kilotons) related to oil consumption
+- `Emissions.Global Share.CO2.Flaring` - The share of global CO2 produced (kilotons) related to flaring
+- `Emissions.Global Share.CO2.Total` - The share of global CO2 produced (kilotons)
+- `Data.Health.Birth Rate` - the birth rate for the particular country and year
+- `Data.Health.Death Rate` - the death rate for the particular country and year
+- `Data.Health.Fertility Rate` - the fertility rate for the particular country and year
+- `Data.Health.Life Expectancy at Birth, Female` - the life expectancy of a female born in the particular country and year
+- `Data.Health.Life Expectancy at Birth, Male` - the life expectancy of a male born in the particular country and year
+- `Data.Health.Life Expectancy at Birth, Total`	- the life expectancy for someone born in the particular country and year
+- `Data.Health.Population Growth` - the population growth of the country in that year
+- `Data.Infrastructure.Mobile Cellular Subscriptions` - the total number of cell phone subscriptions in the particular country and year
+- `Data.Infrastructure.Mobile Cellular Subscriptions per 100 People` - the number of cell phone subscriptions per 100 people in the particular country and year
+- `Data.Infrastructure.Telephone Lines` - the total number of telephone lines in the particular country and year
+- `Data.Infrastructure.Telephone Lines per 100 People` - the number of telephone lines per 100 people in the particular country and year
+- `Data.Rural Development.Agricultural Land` - total area of agricultural land in the particular country and year
+- `Data.Rural Development.Agricultural Land Percent` - percent of the country's land that is used for agriculture in the given year
+- `Data.Rural Development.Arable Land` - total area of arable land in the particular country and year
+- `Data.Rural Development.Arable Land Percent` - percent of the country's land that is arable in the given year
+- `Data.Rural Development.Land Area` - total area of rural land in the particular country and year
+- `Data.Rural Development.Rural Population` - number of people living in rural areas in the particular country and year
+- `Data.Rural Development.Rural Population Growth` - the population growth of rural areas in the particular country in that year
+- `Data.Rural Development.Surface Area` - surface area of rural areas in the particular country and year
+- `Data.Urban Development.Population Density` - density of people living in urban areas in the particular country and year
+- `Data.Urban Development.Urban Population Percent` - percent of the population that lives in urban areas in the given country and year
+- `Data.Urban Development.Urban Population Percent Growth` - the population growth of urban areas in the particular country in that year
