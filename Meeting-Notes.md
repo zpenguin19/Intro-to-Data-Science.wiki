@@ -25,6 +25,7 @@
 ### Agenda: PowerPoint presentation and accompanying PDF
 
 #### Key Discussion Points
-* Create a new Google Slides presentation with all required information to present for the midterm (to be converted to PowerPoint if necessary)
-* Create a new Google Doc file to write all necessary information about the project so far to submit alongside the presentation
-* Discuss team roles and guidelines to make sure everyone is clear on their particular tasks
+* Create a new Google Slides presentation with all required information to present for the midterm (to be converted to PowerPoint if necessary).
+* Create a new Google Doc file to write all necessary information about the project so far to submit alongside the presentation.
+* Discuss team roles and guidelines to make sure everyone is clear on their particular tasks.
+* Consolidate all information on our process so far and discuss next steps.
