@@ -1,4 +1,4 @@
-## Meeting 2/16
+## Meeting 02/16
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
 ### Agenda: Find two datasets 
 
@@ -8,7 +8,7 @@
 * Found datasets regarding sleep and lifestyle data, these were rejected since these datasets talk about different people and different variables. 
 * Found global emissions and global development datasets, these were approved. However, we need to make sure to add missing values in these datasets (as they are currently too clean) and filter out a portion of the dataset (as they are currently too large.)
 
-## Meeting 3/25
+## Meeting 02/25
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
 ### Agenda: Cleaning, wrangling, and merging the datasets
 
@@ -19,3 +19,12 @@
 * Removed extra 'Year' and 'Country' columns after merging.
 * Removed extra 'Data.Health.Total Population' column, as there was already a 'Country.Population' column.
 * After 'dirty'ing, cleaning, and merging, we are left with 770 total rows. We had discussed choosing either certain countries or certain years to study, but since our dataset is significantly smaller than it was originally, we no longer need to do that.
+
+## Meeting 03/02
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: PowerPoint presentation and accompanying PDF
+
+#### Key Discussion Points
+* Create a new Google Slides presentation with all required information to present for the midterm (to be converted to PowerPoint if necessary)
+* Create a new Google Doc file to write all necessary information about the project so far to submit alongside the presentation
+* Discuss team roles and guidelines to make sure everyone is clear on their particular tasks
