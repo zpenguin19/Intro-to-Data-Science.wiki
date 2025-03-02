@@ -29,3 +29,4 @@
 * Create a new Google Doc file to write all necessary information about the project so far to submit alongside the presentation.
 * Discuss team roles and guidelines to make sure everyone is clear on their particular tasks.
 * Consolidate all information on our process so far and discuss next steps.
+* Begin preparations for exploratory analysis.
