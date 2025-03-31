@@ -30,3 +30,23 @@
 * Discuss team roles and guidelines to make sure everyone is clear on their particular tasks.
 * Consolidate all information on our process so far and discuss next steps.
 * Begin preparations for exploratory analysis.
+
+## Meeting 3/26
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Figure out Homework 6 requirements and divide work among group members
+
+#### Key Discussion Points
+* We need to decide on an overarching question regarding global development factors and how it relates to global carbon emissions.
+* We are thinking of splitting it three ways: emissions vs agricultural land, emissions vs urban land, and emissions vs telephone usage.
+* We will plan to work on our individual portions over the next few days, then meet up on Sunday to write the analysis sketch.
+* We took brainstorming notes regarding what we would each be focusing on for this portion of the semester project.
+
+## Meeting 3/31
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Finish up Homework 6 and write the analysis sketch and plan for next time
+
+#### Key Discussion Points
+* We originally planned to meet yesterday, but some of us had other commitments and we ended up meeting today instead.
+* We met in person and worked together to make sure each of our individual pages looked good and had the correct information.
+* We decided to focus on predicting emissions for a country given certain data on different factors of development over the next few weeks, weighted based on its correlation to emissions.
+* We also decided to work on a way to predict emissions over time for a country over the next few weeks.
