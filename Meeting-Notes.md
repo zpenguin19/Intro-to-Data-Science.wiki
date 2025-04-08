@@ -50,3 +50,16 @@
 * We met in person and worked together to make sure each of our individual pages looked good and had the correct information.
 * We decided to focus on predicting emissions for a country given certain data on different factors of development over the next few weeks, weighted based on its correlation to emissions.
 * We also decided to work on a way to predict emissions over time for a country over the next few weeks.
+
+## Meeting 4/8
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Discuss Homework 7 and how we will use the final week before presentations to finish up the analysis
+
+#### Key Discussion Points
+* We originally planned to meet yesterday, but because of other commitments we could not meet until today
+* There is an eight-page limit, so with our three-person group, we will allocate 2 pages per person to include all steps of Homework 7 and allow space for images and tables
+* We decided an individual goal for each group member to focus on over the next week:
+    * Divya will focus on determining which factors have the highest correlation with emissions
+    * Ashwini will focus on determining if development over time for a given country leads to a change in emissions
+    * Zoe will focus on predicting trends for emissions in a particular country in upcoming years
+* We plan to meet this Saturday to discuss our individual findings and work on the group portion of the homework
