@@ -31,7 +31,7 @@
 * Consolidate all information on our process so far and discuss next steps.
 * Begin preparations for exploratory analysis.
 
-## Meeting 3/26
+## Meeting 03/26
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
 ### Agenda: Figure out Homework 6 requirements and divide work among group members
 
@@ -41,7 +41,7 @@
 * We will plan to work on our individual portions over the next few days, then meet up on Sunday to write the analysis sketch.
 * We took brainstorming notes regarding what we would each be focusing on for this portion of the semester project.
 
-## Meeting 3/31
+## Meeting 03/31
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
 ### Agenda: Finish up Homework 6 and write the analysis sketch and plan for next time
 
@@ -51,7 +51,7 @@
 * We decided to focus on predicting emissions for a country given certain data on different factors of development over the next few weeks, weighted based on its correlation to emissions.
 * We also decided to work on a way to predict emissions over time for a country over the next few weeks.
 
-## Meeting 4/8
+## Meeting 04/08
 #### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
 ### Agenda: Discuss Homework 7 and how we will use the final week before presentations to finish up the analysis
 
