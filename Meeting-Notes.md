@@ -63,3 +63,11 @@
     * Ashwini will focus on determining if development over time for a given country leads to a change in emissions
     * Zoe will focus on predicting trends for emissions in a particular country in upcoming years
 * We plan to meet this Saturday to discuss our individual findings and work on the group portion of the homework
+
+## Meeting 4/13
+#### Participants: Ashwini Jha, Zoe Brentzel, Divya Palasamudram
+### Agenda: Discuss individual analysis, finish the group portion of the Homework 7 writeup, and begin working on the presentation
+
+#### Key Discussion Points
+* We originally planned to meet yesterday, but analysis took longer than expected
+* We finished each of our individual goals as well as the business goal
